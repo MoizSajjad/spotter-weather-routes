@@ -24,7 +24,7 @@ npm run dev
 
 Tests: `python manage.py test` in `backend`.
 
-Hosted on Vercel. `vercel.json` deploys the React app and the Django API as two services on one address. The API needs `DJANGO_DEBUG=0`, `DJANGO_SECRET_KEY` and `DJANGO_ALLOWED_HOSTS`.
+Live: https://spotter-weather-routes-three.vercel.app. Hosted on Vercel. `vercel.json` deploys the React app and the Django API as two services on one address. The API needs `DJANGO_DEBUG=0`, `DJANGO_SECRET_KEY` and `DJANGO_ALLOWED_HOSTS`.
 
 ## How it works
 

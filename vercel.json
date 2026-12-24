@@ -2,16 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "frontend": { "root": "frontend/" },
-    "backend": {
-      "root": "backend/",
-      "entrypoint": "config.wsgi:application",
-      "routes": [
-        {
-          "src": "/api/(.*)",
-          "transforms": [{ "type": "request.path", "op": "set", "args": "/api/$1" }]
-        }
-      ]
-    }
+    "backend": { "root": "backend/", "entrypoint": "config.wsgi:application" }
   },
   "rewrites": [
     { "source": "/api/(.*)", "destination": { "service": "backend" } },
