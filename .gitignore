@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+node_modules/
+dist/
+.env
+.playwright-mcp-output/
+fs-assessment-spotter.pdf
