@@ -24,7 +24,7 @@ npm run dev
 
 Tests: `python manage.py test` in `backend`.
 
-To host it, build the `Dockerfile`: Django serves the built React app, so it is one service. `render.yaml` sets it up on Render. Set `DJANGO_SECRET_KEY` and `DJANGO_ALLOWED_HOSTS` anywhere else.
+Hosted on Vercel. `vercel.json` deploys the React app and the Django API as two services on one address. The API needs `DJANGO_DEBUG=0`, `DJANGO_SECRET_KEY` and `DJANGO_ALLOWED_HOSTS`.
 
 ## How it works
 
