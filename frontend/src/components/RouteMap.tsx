@@ -174,7 +174,7 @@ export function RouteMap({ plan, selected, hour, focus, onSelect }: Props) {
 
       const bounds = new maplibregl.LngLatBounds()
       plan.heatmap.points.forEach((point) => bounds.extend(point))
-      instance.fitBounds(bounds, { padding: { top: 50, bottom: 130, left: 50, right: 50 }, duration: 800 })
+      instance.fitBounds(bounds, { padding: { top: 50, bottom: 180, left: 50, right: 50 }, duration: 800 })
     })
     const open = (event: maplibregl.MapLayerMouseEvent) => {
       const { route, index } = event.features![0].properties
