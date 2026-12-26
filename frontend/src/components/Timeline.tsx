@@ -16,7 +16,8 @@ export function Timeline({ departure, hour, onChange }: Props) {
     if (!playing) return
     let last = performance.now()
     let frame = requestAnimationFrame(function tick(now) {
-      const next = Math.min(48, current.current + ((now - last) / 1000) * HOURS_PER_SECOND)
+      // The first frame can be stamped slightly before `last`, which must not move the hour below 0.
+      const next = Math.min(48, current.current + (Math.max(0, now - last) / 1000) * HOURS_PER_SECOND)
       last = now
       onChange(next)
       if (next < 48) frame = requestAnimationFrame(tick)
